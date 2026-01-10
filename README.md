@@ -1,4 +1,4 @@
-# imessage-auto-reply
+# Concept: imessage-auto-reply
 Using Apple Intelligence to draft auto-replies for when you go into hermit goblin mode and are too lazy to reply to all your unread texts
 
 https://github.com/user-attachments/assets/18a46d72-20e2-4970-8602-124d7346b4b0
